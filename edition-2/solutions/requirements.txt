@@ -1,0 +1,17 @@
+# Python 3.11+ ; установка: pip install -r requirements.txt
+jupyter>=1.0
+pandas>=2.2
+matplotlib>=3.8
+networkx>=3.3
+pymongo>=4.8
+redis>=5.0
+cassandra-driver>=3.29
+neo4j>=5.20
+elasticsearch>=8.15,<9
+chromadb>=0.5
+psycopg2-binary>=2.9
+pgvector>=0.3
+sentence-transformers>=3.0
+# учебный режим без сервера (только работы 1 и 2, частично)
+mongomock>=4.1
+fakeredis>=2.23

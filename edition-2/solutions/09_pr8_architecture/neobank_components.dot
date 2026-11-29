@@ -1,0 +1,12 @@
+
+digraph N { rankdir=LR; node [fontname="DejaVu Sans", fontsize=10, shape=box, style="rounded,filled", fillcolor="#FCE9DC"];
+  edge [fontname="DejaVu Sans", fontsize=8, color="#555555"];
+  app [label="Мобильное\nприложение", fillcolor="#EEF3FB"]; gw [label="API-шлюз", fillcolor="#DCE5F3"];
+  cmd [label="Command Service\n(переводы)"]; qry [label="Query Service\n(баланс, выписка)"];
+  es [label="MongoDB\nхранилище событий\n(уникальная версия, $jsonSchema)", shape=cylinder, fillcolor="#F4F4F4"];
+  bus [label="Шина событий\n(Kafka)", shape=cds, fillcolor="#E3F1E7"];
+  proj [label="Проектор\nбалансов"]; rd [label="Redis\nбалансы", shape=cylinder, fillcolor="#F4F4F4"];
+  an [label="ClickHouse\nаналитика трат", shape=cylinder, fillcolor="#F4F4F4"]; sc [label="Скоринг и\nпредложения"];
+  app -> gw; gw -> cmd [label="POST /transfer"]; gw -> qry [label="GET /balance"];
+  cmd -> es [label="MoneyTransferred\n(версия n+1)"]; es -> bus [label="поток изменений"];
+  bus -> proj; proj -> rd; bus -> an; qry -> rd [label="баланс"]; qry -> es [label="выписка"]; an -> sc; }

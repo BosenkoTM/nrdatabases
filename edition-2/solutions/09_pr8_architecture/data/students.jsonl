@@ -1,0 +1,300 @@
+{"student_id": "S0001", "name": "Наталья Михайлова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0002", "name": "Максим Кузнецов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0003", "name": "Алина Иванова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0004", "name": "Ольга Семёнова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0005", "name": "Алексей Лебедев", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0006", "name": "Артём Попов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0007", "name": "Роман Новиков", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0008", "name": "Виктория Кузнецова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0009", "name": "Артём Соколов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0010", "name": "Сергей Попов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0011", "name": "Алексей Волков", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0012", "name": "Дмитрий Петров", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0013", "name": "Максим Михайлов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0014", "name": "Анна Морозова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0015", "name": "Роман Морозов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0016", "name": "Егор Васильев", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": "ООО «ИнфоТех»"}
+{"student_id": "S0017", "name": "Алина Лебедева", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0018", "name": "Мария Смирнова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0019", "name": "Мария Алексеева", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0020", "name": "Дарья Иванова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0021", "name": "Артём Попов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0022", "name": "Наталья Павлова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0023", "name": "Павел Павлов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0024", "name": "Максим Иванов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0025", "name": "Павел Михайлов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0026", "name": "Дмитрий Егоров", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0027", "name": "Алексей Егоров", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0028", "name": "Ольга Козлова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0029", "name": "Артём Семёнов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0030", "name": "Алина Козлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0031", "name": "Анна Михайлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0032", "name": "Ольга Новикова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0033", "name": "Роман Егоров", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0034", "name": "Мария Лебедева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0035", "name": "Иван Попов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0036", "name": "Дмитрий Михайлов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0037", "name": "Наталья Семёнова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0038", "name": "Дарья Попова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0039", "name": "Дмитрий Михайлов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0040", "name": "Виктория Смирнова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0041", "name": "Полина Фёдорова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0042", "name": "Максим Егоров", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0043", "name": "Максим Смирнов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": "ООО «ИнфоТех»"}
+{"student_id": "S0044", "name": "Дарья Петрова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0045", "name": "Дмитрий Кузнецов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0046", "name": "Алина Смирнова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0047", "name": "Артём Новиков", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0048", "name": "Виктория Васильева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0049", "name": "Алина Попова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0050", "name": "Ксения Кузнецова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0051", "name": "Дарья Фёдорова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0052", "name": "Мария Васильева", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0053", "name": "Павел Фёдоров", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0054", "name": "Павел Павлов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0055", "name": "Виктория Новикова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0056", "name": "Алексей Семёнов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0057", "name": "Елена Козлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0058", "name": "Никита Васильев", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0059", "name": "Сергей Михайлов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0060", "name": "Никита Васильев", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0061", "name": "Иван Петров", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0062", "name": "Сергей Новиков", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0063", "name": "Анна Егорова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0064", "name": "Ольга Михайлова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0065", "name": "Мария Новикова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0066", "name": "Максим Морозов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": "Банк «Вектор»"}
+{"student_id": "S0067", "name": "Павел Смирнов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0068", "name": "Артём Лебедев", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0069", "name": "Анна Лебедева", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0070", "name": "Сергей Волков", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": "Банк «Вектор»"}
+{"student_id": "S0071", "name": "Мария Фёдорова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0072", "name": "Наталья Козлова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0073", "name": "Алексей Фёдоров", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0074", "name": "Ольга Лебедева", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0075", "name": "Максим Егоров", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0076", "name": "Алина Морозова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0077", "name": "Сергей Соколов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0078", "name": "Дмитрий Семёнов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0079", "name": "Виктория Егорова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0080", "name": "Дмитрий Лебедев", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": "ООО «ИнфоТех»"}
+{"student_id": "S0081", "name": "Ольга Попова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0082", "name": "Дарья Морозова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0083", "name": "Никита Козлов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0084", "name": "Егор Новиков", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0085", "name": "Максим Егоров", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0086", "name": "Сергей Новиков", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0087", "name": "Елена Михайлова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0088", "name": "Виктория Лебедева", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0089", "name": "Виктория Алексеева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0090", "name": "Анна Волкова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0091", "name": "Дарья Михайлова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0092", "name": "Виктория Морозова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0093", "name": "Роман Козлов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0094", "name": "Иван Кузнецов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0095", "name": "Виктория Морозова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0096", "name": "Никита Новиков", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0097", "name": "Дарья Смирнова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0098", "name": "Иван Иванов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0099", "name": "Елена Егорова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0100", "name": "Наталья Волкова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0101", "name": "Алексей Фёдоров", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0102", "name": "Никита Алексеев", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0103", "name": "Павел Попов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0104", "name": "Дмитрий Павлов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0105", "name": "Ксения Семёнова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0106", "name": "Наталья Козлова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0107", "name": "Артём Михайлов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0108", "name": "Полина Алексеева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": "Банк «Вектор»"}
+{"student_id": "S0109", "name": "Ксения Новикова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0110", "name": "Павел Козлов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0111", "name": "Виктория Егорова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0112", "name": "Егор Иванов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0113", "name": "Павел Волков", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0114", "name": "Дарья Морозова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0115", "name": "Ольга Попова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0116", "name": "Елена Соколова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0117", "name": "Максим Фёдоров", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0118", "name": "Елена Фёдорова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0119", "name": "Анна Козлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0120", "name": "Егор Попов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0121", "name": "Ксения Петрова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0122", "name": "Мария Алексеева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0123", "name": "Алина Фёдорова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0124", "name": "Никита Михайлов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0125", "name": "Алина Лебедева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0126", "name": "Дмитрий Соколов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0127", "name": "Елена Козлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0128", "name": "Егор Фёдоров", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0129", "name": "Полина Кузнецова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0130", "name": "Сергей Лебедев", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0131", "name": "Наталья Васильева", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": "Банк «Вектор»"}
+{"student_id": "S0132", "name": "Роман Фёдоров", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": "Банк «Вектор»"}
+{"student_id": "S0133", "name": "Наталья Павлова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0134", "name": "Виктория Морозова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0135", "name": "Роман Иванов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0136", "name": "Полина Новикова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0137", "name": "Егор Кузнецов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0138", "name": "Мария Петрова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0139", "name": "Виктория Козлова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0140", "name": "Мария Алексеева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0141", "name": "Анна Соколова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0142", "name": "Иван Соколов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0143", "name": "Полина Попова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0144", "name": "Алексей Фёдоров", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0145", "name": "Мария Семёнова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0146", "name": "Наталья Павлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0147", "name": "Сергей Семёнов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0148", "name": "Елена Кузнецова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0149", "name": "Дарья Новикова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0150", "name": "Роман Егоров", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0151", "name": "Дарья Козлова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0152", "name": "Сергей Алексеев", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0153", "name": "Полина Алексеева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0154", "name": "Егор Смирнов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0155", "name": "Мария Семёнова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0156", "name": "Елена Лебедева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": "Банк «Вектор»"}
+{"student_id": "S0157", "name": "Никита Кузнецов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0158", "name": "Ксения Егорова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0159", "name": "Павел Михайлов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0160", "name": "Дмитрий Семёнов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0161", "name": "Анна Фёдорова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0162", "name": "Виктория Петрова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": "ООО «ИнфоТех»"}
+{"student_id": "S0163", "name": "Сергей Егоров", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0164", "name": "Наталья Иванова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0165", "name": "Мария Семёнова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0166", "name": "Никита Новиков", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0167", "name": "Егор Попов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0168", "name": "Павел Иванов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0169", "name": "Иван Егоров", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0170", "name": "Артём Михайлов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0171", "name": "Алексей Попов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0172", "name": "Ксения Васильева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0173", "name": "Алексей Соколов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0174", "name": "Наталья Петрова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0175", "name": "Павел Морозов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0176", "name": "Ольга Алексеева", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0177", "name": "Мария Семёнова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0178", "name": "Виктория Волкова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0179", "name": "Дарья Морозова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0180", "name": "Павел Лебедев", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0181", "name": "Дмитрий Попов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0182", "name": "Ксения Козлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0183", "name": "Виктория Попова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0184", "name": "Ксения Соколова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0185", "name": "Дмитрий Волков", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": "Банк «Вектор»"}
+{"student_id": "S0186", "name": "Егор Кузнецов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0187", "name": "Иван Морозов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0188", "name": "Дарья Соколова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0189", "name": "Елена Иванова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0190", "name": "Максим Новиков", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0191", "name": "Ольга Морозова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0192", "name": "Максим Попов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0193", "name": "Мария Семёнова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0194", "name": "Максим Фёдоров", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0195", "name": "Полина Алексеева", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0196", "name": "Егор Кузнецов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0197", "name": "Наталья Козлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0198", "name": "Полина Павлова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0199", "name": "Максим Соколов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0200", "name": "Полина Алексеева", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0201", "name": "Наталья Волкова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0202", "name": "Мария Кузнецова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": "Банк «Вектор»"}
+{"student_id": "S0203", "name": "Роман Козлов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0204", "name": "Виктория Смирнова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0205", "name": "Дарья Соколова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0206", "name": "Артём Козлов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": "Банк «Вектор»"}
+{"student_id": "S0207", "name": "Виктория Козлова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0208", "name": "Павел Иванов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0209", "name": "Артём Иванов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0210", "name": "Дмитрий Васильев", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": "ООО «ИнфоТех»"}
+{"student_id": "S0211", "name": "Полина Морозова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0212", "name": "Алина Кузнецова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": "ООО «ИнфоТех»"}
+{"student_id": "S0213", "name": "Павел Семёнов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0214", "name": "Ольга Павлова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0215", "name": "Алина Егорова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0216", "name": "Ольга Фёдорова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0217", "name": "Мария Иванова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0218", "name": "Дарья Михайлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0219", "name": "Мария Морозова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0220", "name": "Павел Попов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": "Банк «Вектор»"}
+{"student_id": "S0221", "name": "Роман Семёнов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0222", "name": "Виктория Павлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0223", "name": "Сергей Морозов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0224", "name": "Ксения Волкова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0225", "name": "Елена Васильева", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0226", "name": "Роман Семёнов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0227", "name": "Полина Кузнецова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0228", "name": "Роман Смирнов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0229", "name": "Анна Смирнова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0230", "name": "Дмитрий Павлов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0231", "name": "Иван Семёнов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0232", "name": "Анна Семёнова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0233", "name": "Дмитрий Павлов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0234", "name": "Алина Петрова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0235", "name": "Ксения Смирнова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0236", "name": "Павел Новиков", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0237", "name": "Артём Фёдоров", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0238", "name": "Артём Васильев", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0239", "name": "Анна Волкова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0240", "name": "Егор Соколов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0241", "name": "Мария Павлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0242", "name": "Виктория Васильева", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": "ООО «ИнфоТех»"}
+{"student_id": "S0243", "name": "Иван Лебедев", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0244", "name": "Роман Фёдоров", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0245", "name": "Полина Соколова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0246", "name": "Егор Фёдоров", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0247", "name": "Сергей Васильев", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0248", "name": "Дмитрий Павлов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0249", "name": "Дарья Васильева", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0250", "name": "Иван Лебедев", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0251", "name": "Мария Волкова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0252", "name": "Алексей Васильев", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0253", "name": "Алексей Егоров", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": null}
+{"student_id": "S0254", "name": "Ольга Васильева", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": "Банк «Вектор»"}
+{"student_id": "S0255", "name": "Анна Михайлова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0256", "name": "Мария Егорова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0257", "name": "Елена Фёдорова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": "Банк «Вектор»"}
+{"student_id": "S0258", "name": "Алексей Кузнецов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": "ООО «ИнфоТех»"}
+{"student_id": "S0259", "name": "Дарья Козлова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0260", "name": "Виктория Волкова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0261", "name": "Артём Михайлов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0262", "name": "Алексей Смирнов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0263", "name": "Полина Егорова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0264", "name": "Егор Смирнов", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0265", "name": "Артём Фёдоров", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0266", "name": "Анна Соколова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0267", "name": "Артём Новиков", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-1", "organization": null}
+{"student_id": "S0268", "name": "Егор Алексеев", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0269", "name": "Артём Павлов", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0270", "name": "Виктория Петрова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0271", "name": "Наталья Фёдорова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0272", "name": "Полина Волкова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-4", "organization": "Банк «Вектор»"}
+{"student_id": "S0273", "name": "Павел Смирнов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0274", "name": "Елена Иванова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0275", "name": "Иван Васильев", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0276", "name": "Виктория Смирнова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0277", "name": "Мария Васильева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0278", "name": "Мария Иванова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0279", "name": "Дмитрий Новиков", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0280", "name": "Павел Егоров", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": "АО «Северный ритейл»"}
+{"student_id": "S0281", "name": "Полина Кузнецова", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0282", "name": "Дарья Фёдорова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0283", "name": "Алексей Волков", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": "ООО «Логистика-Плюс»"}
+{"student_id": "S0284", "name": "Полина Иванова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": null}
+{"student_id": "S0285", "name": "Дарья Васильева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0286", "name": "Максим Лебедев", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": null}
+{"student_id": "S0287", "name": "Ксения Кузнецова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}
+{"student_id": "S0288", "name": "Дарья Петрова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0289", "name": "Максим Васильев", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-3", "organization": "Банк «Вектор»"}
+{"student_id": "S0290", "name": "Дарья Фёдорова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": null}
+{"student_id": "S0291", "name": "Павел Васильев", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-3", "organization": null}
+{"student_id": "S0292", "name": "Елена Васильева", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-2", "organization": null}
+{"student_id": "S0293", "name": "Артём Смирнов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": "ООО «ИнфоТех»"}
+{"student_id": "S0294", "name": "Роман Лебедев", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-1", "organization": null}
+{"student_id": "S0295", "name": "Наталья Егорова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-2", "organization": null}
+{"student_id": "S0296", "name": "Полина Кузнецова", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-1", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0297", "name": "Ксения Васильева", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-3", "organization": null}
+{"student_id": "S0298", "name": "Артём Алексеев", "program_code": "44.04.01", "program": "Педагогическое образование", "group": "44-2", "organization": null}
+{"student_id": "S0299", "name": "Артём Михайлов", "program_code": "09.03.03", "program": "Прикладная информатика", "group": "09-4", "organization": "ГБОУ Школа № 1501"}
+{"student_id": "S0300", "name": "Анна Фёдорова", "program_code": "38.04.05", "program": "Бизнес-информатика", "group": "38-4", "organization": null}

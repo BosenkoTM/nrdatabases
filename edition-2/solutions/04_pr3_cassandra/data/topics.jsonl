@@ -1,0 +1,11 @@
+{"topic_id": "T01", "title": "Модели данных и СУБД", "prerequisites": []}
+{"topic_id": "T02", "title": "Теорема CAP и модель PACELC", "prerequisites": ["T01"]}
+{"topic_id": "T03", "title": "Документо-ориентированные СУБД", "prerequisites": ["T01"]}
+{"topic_id": "T04", "title": "Хранилища «ключ-значение»", "prerequisites": ["T01"]}
+{"topic_id": "T05", "title": "Колоночные СУБД", "prerequisites": ["T02"]}
+{"topic_id": "T06", "title": "Графовые СУБД", "prerequisites": ["T01"]}
+{"topic_id": "T07", "title": "Полнотекстовый поиск", "prerequisites": ["T03"]}
+{"topic_id": "T08", "title": "Эмбеддинги и векторный поиск", "prerequisites": ["T07"]}
+{"topic_id": "T09", "title": "RAG и LLM-ассистенты", "prerequisites": ["T08"]}
+{"topic_id": "T10", "title": "СУБД в агентных системах ИИ", "prerequisites": ["T09", "T06"]}
+{"topic_id": "T11", "title": "Выбор и проектирование NoSQL-решений", "prerequisites": ["T02", "T05", "T06"]}

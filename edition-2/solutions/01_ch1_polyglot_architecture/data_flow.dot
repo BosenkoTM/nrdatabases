@@ -1,0 +1,24 @@
+
+digraph G {
+  rankdir=LR; fontname="DejaVu Sans"; node [fontname="DejaVu Sans", fontsize=10, shape=box, style="rounded,filled"];
+  edge [fontname="DejaVu Sans", fontsize=8, color="#555555"];
+  subgraph cluster_clients { label="Клиенты"; style=dashed; web [label="Веб и мобильное\nприложение", fillcolor="#EEF3FB"]; }
+  gw [label="API-шлюз", fillcolor="#DCE5F3"];
+  subgraph cluster_svc { label="Микросервисы"; style=dashed;
+    bill [label="Биллинг", fillcolor="#FCE9DC"]; prof [label="Профили", fillcolor="#FCE9DC"];
+    cat [label="Каталог", fillcolor="#FCE9DC"]; sess [label="Сессии", fillcolor="#FCE9DC"];
+    an [label="Аналитика", fillcolor="#FCE9DC"]; rec [label="Рекомендации", fillcolor="#FCE9DC"]; srch [label="Поиск", fillcolor="#FCE9DC"]; }
+  bus [label="Шина событий\n(Kafka / Redis Streams)", shape=cds, fillcolor="#E3F1E7"];
+  pg [label="PostgreSQL\nплатежи + outbox", shape=cylinder, fillcolor="#F4F4F4"];
+  mp [label="MongoDB\nпрофили", shape=cylinder, fillcolor="#F4F4F4"];
+  mc [label="MongoDB + Redis\nкаталог", shape=cylinder, fillcolor="#F4F4F4"];
+  rs [label="Redis\nсессии", shape=cylinder, fillcolor="#F4F4F4"];
+  cs [label="Cassandra\nсобытия", shape=cylinder, fillcolor="#F4F4F4"];
+  nj [label="Neo4j\nграф", shape=cylinder, fillcolor="#F4F4F4"];
+  es [label="Elasticsearch\nтекст + векторы", shape=cylinder, fillcolor="#F4F4F4"];
+  web -> gw; gw -> {bill prof cat sess srch rec};
+  bill -> pg; prof -> mp; cat -> mc; sess -> rs; an -> cs; rec -> nj; srch -> es;
+  pg -> bus [label="PaymentSucceeded\n(outbox)"]; web -> an [label="клики, досмотры", style=dashed];
+  bus -> cat [label="открыть доступ"]; bus -> rec [label="связь\nстудент–курс"]; bus -> an [label="события\nоплат"];
+  cat -> bus [label="CourseUpdated"]; bus -> srch [label="переиндексация"];
+}
