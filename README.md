@@ -2,6 +2,8 @@
 
 [![Лань](https://img.shields.io/badge/Издательство-Лань-1F5FA8?style=for-the-badge)](https://lanbook.ru/catalog/informatika/nerelyatsionnye-bazy-dannykh/) [![1-е издание](https://img.shields.io/badge/1--е_издание-2026_·_архив-5E6E84?style=for-the-badge)](edition-1/README.md) [![2-е издание](https://img.shields.io/badge/2--е_издание-в_издательстве-007F77?style=for-the-badge)](edition-2/README.md) [![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge)](LICENSE)
 
+<a href="https://lanbook.ru/catalog/informatika/nerelyatsionnye-bazy-dannykh/"><img src="edition-1/cover.jpg" alt="Обложка учебника «Нереляционные базы данных» (1-е издание)" width="200" align="right"></a>
+
 Репозиторий содержит программные материалы к учебнику **«Нереляционные базы данных»** (автор — Т. М. Босенко, Московский городской педагогический университет): практические работы, данные, учебный стенд и эталонные решения.
 
 Материалы предназначены для обучающихся по направлениям подготовки укрупнённых групп специальностей и направлений подготовки 09.00.00 «Информатика и вычислительная техника», 38.00.00 «Экономика и управление» и 44.00.00 «Образование и педагогические науки».
@@ -25,7 +27,7 @@
 
 > Босенко, Т. М. Нереляционные базы данных : учебник / Т. М. Босенко. — Санкт-Петербург : Лань, 2026. — 244 с. — ISBN 978-5-507-56310-4.
 
-Выходные данные 2-го издания будут добавлены после выхода книги.
+Страница 1-го издания: [lanbook.ru](https://lanbook.ru/catalog/informatika/nerelyatsionnye-bazy-dannykh/). Выходные данные 2-го издания будут добавлены после выхода книги.
 
 ## Об авторе
 
