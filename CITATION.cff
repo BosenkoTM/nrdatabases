@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Если вы используете эти материалы, ссылайтесь на учебник."
+title: "Нереляционные базы данных: учебные материалы"
+authors:
+  - family-names: "Босенко"
+    given-names: "Тимур Муртазович"
+    affiliation: "Московский городской педагогический университет"
+repository-code: "https://github.com/BosenkoTM/nrdatabases"
+license: Apache-2.0
+preferred-citation:
+  type: book
+  title: "Нереляционные базы данных: учебник"
+  authors:
+    - family-names: "Босенко"
+      given-names: "Тимур Муртазович"
+  publisher:
+    name: "Лань"
+  year: 2026
+  isbn: "978-5-507-56310-4"
