@@ -1,78 +1,32 @@
+# Нереляционные базы данных: учебные материалы
 
-# Нереляционные базы данных (NoSQL): учебные материалы
+[![Лань](https://img.shields.io/badge/Издательство-Лань-1F5FA8?style=for-the-badge)](https://lanbook.ru/catalog/informatika/nerelyatsionnye-bazy-dannykh/) [![1-е издание](https://img.shields.io/badge/1--е_издание-2026_·_архив-5E6E84?style=for-the-badge)](edition-1/README.md) [![2-е издание](https://img.shields.io/badge/2--е_издание-рукопись_готова-007F77?style=for-the-badge)](edition-2/README.md) [![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge)](LICENSE)
 
-Этот репозиторий содержит программные материалы, интерактивные задания и примеры проектирования к учебнику **«Нереляционные базы данных»** (автор: Т.М. Босенко, 2026). 
+Репозиторий содержит программные материалы к учебнику **«Нереляционные базы данных»** (автор — Т. М. Босенко, Московский городской педагогический университет): практические работы, данные, учебный стенд и исходники рисунков.
 
-Материалы ориентированы на студентов направлений «Бизнес-информатика», «Data Engineering» и «Архитектура ИТ-систем». Основной упор сделан на практическое освоение современных NoSQL-решений в связке с облачными платформами и технологиями искусственного интеллекта.
+Материалы предназначены для обучающихся по направлениям 38.03.05 и 38.04.05 «Бизнес-информатика», 44.04.01 «Педагогическое образование» (программа «Учитель информатики с дополнительной квалификацией „Дизайнер баз данных и администратор“»), а также для аспирантов и специалистов в области данных.
 
-## 🚀 Быстрый старт (Google Colab)
+## Издания
 
-Все практические работы адаптированы для запуска в среде Google Colab. Для начала работы просто откройте соответствующий файл из списка ниже:
+| Издание | Статус | Каталог | Что внутри |
+|---|---|---|---|
+| **2-е издание** (Лань, 2027) | рукопись подготовлена | [`edition-2`](edition-2/README.md) | 9 глав, 8 практических работ на сквозном кейсе, локальный стенд Docker, 48 векторных рисунков, главы о векторных БД и СУБД в агентных системах ИИ |
+| **1-е издание** (Лань, 2026, 244 с., ISBN 978-5-507-56310-4) | архив | [`edition-1`](edition-1/README.md) | тетради практических работ к главам 2–8 |
 
-*   [**Глава 2: MongoDB**](./practice/glava_02.ipynb) — Работа с документо-ориентированной СУБД.
-*   [**Глава 3: Redis**](./practice/glava_03_Redis.ipynb) — Системы реального времени и кэширование.
-*   [**Глава 4: Cassandra**](./practice/glava_04_Cassandra.ipynb) — Колоночные БД и IoT-метрики.
-*   [**Глава 5: Neo4j**](./practice/glava_05_Neo4j.ipynb) — Графовые модели и рекомендации.
-*   [**Глава 6: Elasticsearch**](./practice/glava_06_Elasticsearch.ipynb) — Полнотекстовый поиск и автодополнение.
-*   [**Глава 7: Vector DB**](./practice/glava_07.ipynb) — Семантический поиск и интеграция с LLM (ИИ).
-*   [**Глава 8: Patterns**](./practice/glava_08.ipynb) — Проектирование (CQRS, Event Sourcing).
+Новые изменения вносятся только в `edition-2`. Каталог `edition-1` сохранён без изменений содержания (удалены только учётные данные облачных сервисов). Прежние ссылки на каталог `practice/` ведут на [страницу-указатель](practice/README.md).
 
----
+## Технологии 2-го издания
 
-## 📂 Обзор практических приложений (Appendices)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://docs.docker.com/compose/) [![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com/docs/) [![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)](https://redis.io/docs/) [![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)](https://cassandra.apache.org/doc/) [![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)](https://neo4j.com/docs/) [![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)](https://www.elastic.co/docs) [![Chroma](https://img.shields.io/badge/Chroma-5A3FC0?style=flat-square)](https://docs.trychroma.com/) [![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/pgvector/pgvector) [![Ollama](https://img.shields.io/badge/Ollama-33465E?style=flat-square)](https://ollama.com/) [![MCP](https://img.shields.io/badge/MCP-6750A4?style=flat-square)](https://modelcontextprotocol.io/)
 
-В репозитории реализованы кейсы, описывающие архитектуру и код для реальных бизнес-задач:
+Полный перечень с версиями — в [`edition-2/README.md`](edition-2/README.md) и [`edition-2/docs/versions.md`](edition-2/docs/versions.md).
 
-### [Приложение А. Проектирование полиглотной архитектуры]()
-Кейс образовательной платформы «EduTech Global». Демонстрация паттерна **Polyglot Persistence**, обоснование выбора СУБД (PostgreSQL, MongoDB, Redis, Neo4j, Cassandra, Elasticsearch) для разных модулей системы на основе теоремы CAP.
+## Как ссылаться
 
-### [Приложение Б. Бэкенд интернет-магазина (MongoDB Atlas)](./practice/glava_02.ipynb)
-Полная программная реализация класса `OnlineStore`. 
-*   **Функционал.** Атомарное списание остатков, управление транзакциями, сложные отчеты через Aggregation Framework.
-*   **Стек:** Python, PyMongo, MongoDB Atlas.
+> Босенко, Т. М. Нереляционные базы данных : учебник / Т. М. Босенко. — Санкт-Петербург : Лань, 2026. — 244 с. — ISBN 978-5-507-56310-4.
 
-### [Приложение В. Система реального времени (Redis)](./practice/glava_03_Redis.ipynb)
-Реализация высокопроизводительных модулей для веб-платформ.
-*   **Функционал.** Отслеживание онлайн-статусов пользователей, защита API через алгоритм **Sliding Window Log (Rate Limiting)**.
-*   **Стек:** Redis (fakeredis), Matplotlib.
+Выходные данные 2-го издания будут добавлены после выхода книги.
 
-### [Приложение Г. Подсистема метрик IoT (Cassandra / Astra DB)](./practice/glava_04_Cassandra.ipynb)
-Работа с временными рядами и большими данными.
-*   **Функционал.** Генерация и пакетная загрузка (`Bulk Insert`) данных с датчиков, детекция аномального перегрева.
-*   **Стек:** DataStax Astra DB, astrapy.
+## Об авторе
 
-### [Приложение Д. Рекомендательная система (Neo4j)](./glava_05_Neo4j.ipynb)
-Использование графовых алгоритмов для анализа связей.
-*   **Функционал.** Коллаборативная фильтрация на языке Cypher, расчет популярности товаров через алгоритм **PageRank**.
-*   **Стек:** Neo4j Sandbox, Graph Data Science (GDS).
-
-### [Приложение Е. Поисковый сервис (Elasticsearch)](./practice/glava_06_Elasticsearch.ipynb)
-Разработка интеллектуального поиска по каталогу.
-*   **Функционал.** Кастомные анализаторы (морфология), нечеткий поиск (`fuzziness`), автодополнение запросов (`autocomplete`).
-*   **Стек:** Elastic Cloud, Python Elasticsearch Client.
-
-### [Приложение Ж. Семантический поиск (ChromaDB / Vector DB)](./practice/glava_07.ipynb)
-Инфраструктура для современных ИИ-ассистентов.
-*   **Функционал.** Поиск «по смыслу» с использованием векторных эмбеддингов, визуализация семантической дистанции (L2). Основа для RAG-архитектур.
-*   **Стек:** ChromaDB, Sentence-Transformers.
-
-### [Приложение И. Банковская система (CQRS / Event Sourcing)](./practice/glava_08.ipynb)
-Проектирование систем с высочайшими требованиями к аудиту.
-*   **Функционал.** Разделение потоков записи (MongoDB Event Store) и чтения (Redis Read Model) для реализации необанка.
-*   **Стек:** Концептуальное проектирование в нотации C4.
-
----
-
-## 🛠 Технологический стек
-*   **Языки:** Python 3.10+, Cypher (Neo4j), AQL/SQL.
-*   **Облачные платформы:** MongoDB Atlas, DataStax Astra, Elastic Cloud, Neo4j Sandbox.
-*   **Библиотеки:** `pymongo`, `redis-py`, `astrapy`, `neo4j-driver`, `elasticsearch`, `chromadb`.
-
-## 📖 Об авторе
-**Босенко Тимур Муртазович** — к.т.н., доцент департамента информатики, управления и технологий МГПУ.
-
-Если вы используете эти материалы в своей учебной или научной деятельности, пожалуйста, ссылайтесь на официальное издание учебника:
-> *Босенко Т. М. Нереляционные базы данных : учебник / Т. М. Босенко. — Москва : 2026. — 245 с.*
-
----
-**GitHub Repository:** [https://github.com/BosenkoTM/nrdatabases](https://github.com/BosenkoTM/nrdatabases)
+**Босенко Тимур Муртазович** — кандидат технических наук, доцент, Институт цифрового образования МГПУ.
