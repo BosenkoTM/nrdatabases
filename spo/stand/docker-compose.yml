@@ -1,0 +1,125 @@
+name: nrdb_stand
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: edu-postgres
+    environment:
+      POSTGRES_DB: practice_db
+      POSTGRES_USER: dba_admin
+      POSTGRES_PASSWORD: ChangeMe_Pg2027!
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dba_admin -d practice_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mongodb:
+    image: mongo:8.0
+    container_name: edu-mongodb
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: dba_admin
+      MONGO_INITDB_ROOT_PASSWORD: ChangeMe_Mongo2027!
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+      - ./mongo-keyfile:/etc/mongo/keyfile:ro
+    command: ["--replSet", "rs0", "--keyFile", "/etc/mongo/keyfile", "--bind_ip_all"]
+
+  redis:
+    image: redis:7.4-alpine
+    container_name: edu-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: ["sh", "-c", "touch /data/users.acl && exec redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru --aclfile /data/users.acl"]
+
+  cassandra:
+    image: cassandra:5.0
+    container_name: edu-cassandra
+    environment:
+      CASSANDRA_CLUSTER_NAME: PracticeCluster
+      MAX_HEAP_SIZE: 512M
+      HEAP_NEWSIZE: 128M
+    ports:
+      - "9042:9042"
+    volumes:
+      - cassandra_data:/var/lib/cassandra
+
+  clickhouse:
+    image: clickhouse/clickhouse-server:24.8-alpine
+    container_name: edu-clickhouse
+    environment:
+      CLICKHOUSE_DB: practice_olap
+      CLICKHOUSE_USER: dba_admin
+      CLICKHOUSE_PASSWORD: ChangeMe_Ch2027!
+    ports:
+      - "8123:8123"
+      - "9000:9000"
+    volumes:
+      - ch_data:/var/lib/clickhouse
+
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: edu-neo4j
+    environment:
+      NEO4J_AUTH: neo4j/ChangeMe_Neo2027!
+      NEO4J_server_memory_heap_initial__size: 256m
+      NEO4J_server_memory_heap_max__size: 512m
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - neo4j_data:/data
+
+  opensearch:
+    image: opensearchproject/opensearch:2.18.0
+    container_name: edu-opensearch
+    environment:
+      discovery.type: single-node
+      OPENSEARCH_INITIAL_ADMIN_PASSWORD: ChangeMe_Os2027!
+      OPENSEARCH_JAVA_OPTS: "-Xms512m -Xmx512m"
+      path.repo: /var/backups/opensearch
+    ports:
+      - "9200:9200"
+    volumes:
+      - os_data:/usr/share/opensearch/data
+      - ./backups/opensearch:/var/backups/opensearch
+
+  opensearch-dashboards:
+    image: opensearchproject/opensearch-dashboards:2.18.0
+    container_name: edu-os-dashboards
+    environment:
+      OPENSEARCH_HOSTS: '["https://opensearch:9200"]'
+    ports:
+      - "5601:5601"
+    depends_on:
+      - opensearch
+
+  kafka:
+    image: apache/kafka:3.8.0
+    container_name: edu-kafka
+    profiles: ["streaming"]
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://edu-kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@edu-kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+
+volumes:
+  pg_data:
+  mongo_data:
+  redis_data:
+  cassandra_data:
+  ch_data:
+  neo4j_data:
+  os_data:

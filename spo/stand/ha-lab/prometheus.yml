@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s
+scrape_configs:
+  - job_name: 'redis_master'
+    static_configs: [{ targets: ['redis-exporter-master:9121'] }]
+  - job_name: 'redis_replica'
+    static_configs: [{ targets: ['redis-exporter-replica:9121'] }]

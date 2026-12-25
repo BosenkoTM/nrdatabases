@@ -1,0 +1,42 @@
+services:
+  redis-master:
+    image: redis:7.4-alpine
+    container_name: ha-redis-master
+    ports: ["16379:6379"]
+  redis-replica:
+    image: redis:7.4-alpine
+    container_name: ha-redis-replica
+    command: ["redis-server", "--replicaof", "redis-master", "6379"]
+    ports: ["16380:6379"]
+    depends_on: [redis-master]
+  sentinel-1:
+    image: redis:7.4-alpine
+    container_name: ha-sentinel-1
+    command: ["redis-sentinel", "/etc/redis/sentinel.conf"]
+    volumes: ["./sentinel-1.conf:/etc/redis/sentinel.conf"]
+    depends_on: [redis-master, redis-replica]
+  sentinel-2:
+    image: redis:7.4-alpine
+    container_name: ha-sentinel-2
+    command: ["redis-sentinel", "/etc/redis/sentinel.conf"]
+    volumes: ["./sentinel-2.conf:/etc/redis/sentinel.conf"]
+    depends_on: [redis-master, redis-replica]
+  sentinel-3:
+    image: redis:7.4-alpine
+    container_name: ha-sentinel-3
+    command: ["redis-sentinel", "/etc/redis/sentinel.conf"]
+    volumes: ["./sentinel-3.conf:/etc/redis/sentinel.conf"]
+    depends_on: [redis-master, redis-replica]
+  redis-exporter-master:
+    image: oliver006/redis_exporter:v1.66.0
+    environment: { REDIS_ADDR: "redis://redis-master:6379" }
+  redis-exporter-replica:
+    image: oliver006/redis_exporter:v1.66.0
+    environment: { REDIS_ADDR: "redis://redis-replica:6379" }
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    volumes: ["./prometheus.yml:/etc/prometheus/prometheus.yml"]
+    ports: ["9090:9090"]
+  grafana:
+    image: grafana/grafana:11.3.0
+    ports: ["3000:3000"]

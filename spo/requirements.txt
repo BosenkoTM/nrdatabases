@@ -1,0 +1,10 @@
+jupyterlab>=4.1
+jupyterlab-language-pack-ru-RU
+pandas>=2.0
+ipykernel
+nbformat
+nbclient
+psycopg[binary]>=3.1
+pymongo>=4.6
+redis>=5.0
+requests>=2.31
